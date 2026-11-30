@@ -1,0 +1,9 @@
+1. Put checker.py inside your existing aeron-assignment folder (beside .venv).
+2. From that folder, run:
+   python checker.py ..
+3. flags.csv appears in your current aeron-assignment folder.
+4. Don't upload the source data pack to a public GitHub repository.
+5. Still needed: station comparison analyses, GPS position checks, report, personal DECISIONS.md, README, ai_logs, recording.
+
+The checker is a conservative baseline. Sensor biases (S02, S04, S07) need
+additional evidence and cannot be handled by simple range checks alone.

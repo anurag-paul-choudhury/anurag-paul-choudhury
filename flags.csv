@@ -1,0 +1,37 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S02,pressure_hpa,2025-03-21 00:00,2025-04-11 23:50,Possible pressure calibration shift,exclude,"After pressure-board work, median S02-S03 pressure difference changed from -10.0 to -3.3 hPa (5-day windows); hold post-work pressure pending calibration, not a guessed offset."
+S03,temp_c,2025-03-18 06:00,2025-03-21 14:00,Frozen sensor reading,exclude,"Exactly 6.5 for 481 consecutive samples (>=24 hours), unlikely to be natural for temp_c."
+S04,rain_mm,2025-03-29 00:00,2025-04-01 23:50,Rain gauge likely obstructed,exclude,Gauge cleaning noted; S04 recorded 0.0 mm over 4 days while 3 nearby stations each recorded at least 5 mm; do not reconstruct rainfall.
+S05,rh_pct,2025-03-07 12:10,2025-03-07 12:10,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 13:30,2025-03-07 13:30,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 14:00,2025-03-07 14:00,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 14:30,2025-03-07 14:30,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 15:00,2025-03-07 15:00,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 15:40,2025-03-07 15:40,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 16:00,2025-03-07 16:00,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 16:30,2025-03-07 16:30,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 16:50,2025-03-07 17:00,Outside physical range,exclude,2 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 17:50,2025-03-07 17:50,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 18:20,2025-03-07 18:20,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 18:50,2025-03-07 18:50,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 19:10,2025-03-07 19:30,Outside physical range,exclude,3 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 20:00,2025-03-07 20:00,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 20:30,2025-03-07 20:30,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 20:50,2025-03-07 20:50,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 21:10,2025-03-07 21:40,Outside physical range,exclude,4 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-07 22:40,2025-03-07 23:40,Outside physical range,exclude,7 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 00:10,2025-03-08 00:40,Outside physical range,exclude,4 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 01:00,2025-03-08 01:00,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 01:20,2025-03-08 02:10,Outside physical range,exclude,6 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 02:30,2025-03-08 02:30,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 02:50,2025-03-08 02:50,Outside physical range,exclude,1 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 03:10,2025-03-08 05:50,Outside physical range,exclude,17 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 06:10,2025-03-08 06:30,Outside physical range,exclude,3 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 06:50,2025-03-08 07:00,Outside physical range,exclude,2 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 07:30,2025-03-08 08:50,Outside physical range,exclude,9 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 09:10,2025-03-08 12:50,Outside physical range,exclude,23 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S05,rh_pct,2025-03-08 13:10,2025-03-11 00:00,Outside physical range,exclude,354 readings violate the allowed rh_pct range (0 to 100); do not clip to a boundary.
+S06,metadata,2025-03-24 10:10,2025-04-11 17:50,Logger clock offset,correct,GPS confirms a +6-hour logger offset after a backward jump; +6 hours to timestamps after the reset in original row order (not to weather values).
+S07,wind_kmh,2025-03-26 00:00,2025-04-11 23:50,Possible wind sensor under-reading,exclude,"After anemometer replacement, mean wind ratio to S08 fell 1.07 to 0.23 (matched 5-day windows); verify wiring/pulse scaling before using later wind speeds."
+S08,all,2025-03-16 14:00,2025-03-18 01:30,Missing logger intervals,exclude,214 expected 10-minute timestamps absent; do not invent measurements.
+S08,metadata,2025-04-05 00:00,2025-04-05 23:50,Identical duplicate records,correct,144 timestamps repeat with identical measurements; retain one row per timestamp.
