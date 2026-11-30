@@ -86,9 +86,7 @@ def detect_clock_shift(df, gps_path, station, flags, interval):
         return df
 
     reset = backward_positions[0]
-    # A retransmitted block appended at the end can also reverse timestamps.
-    # If every appended row is an exact copy of an earlier complete row,
-    # this is a duplication issue, not a logger clock error.
+    
     earlier = set(map(tuple, df.iloc[:reset][["timestamp_utc"] + MEASUREMENTS].itertuples(index=False, name=None)))
     appended = list(map(tuple, df.iloc[reset:][["timestamp_utc"] + MEASUREMENTS].itertuples(index=False, name=None)))
     if appended and all(row in earlier for row in appended):
@@ -99,7 +97,7 @@ def detect_clock_shift(df, gps_path, station, flags, interval):
     gps = parse_rmc_offsets(gps_path)
     prior = [offset for gps_t, offset in gps if gps_t <= old_t]
     after = [offset for gps_t, offset in gps if gps_t >= old_t + pd.Timedelta(minutes=interval)]
-    # GPS offset before/after should be measured independently of logger clock.
+    
     if prior and after:
         prior_median = float(pd.Series(prior[-24:]).median())
         after_median = float(pd.Series(after[:24]).median())
@@ -157,7 +155,7 @@ def evaluate_station(path, station, gps_dir, start, end, interval, flags):
         duplicate_times = run["timestamp_utc"].nunique()
         identical = all(len(g.drop_duplicates(subset=MEASUREMENTS)) == 1
                         for _, g in run.groupby("timestamp_utc"))
-        # A verified reset should not be treated as deletable duplicate data.
+        
         issue = "Identical duplicate records" if identical else "Conflicting duplicate timestamps"
         action = "correct" if identical else "exclude"
         note = (f"{duplicate_times} timestamps repeat with identical measurements; retain one row per timestamp."
@@ -185,8 +183,7 @@ def evaluate_station(path, station, gps_dir, start, end, interval, flags):
                 "Outside physical range", "exclude",
                 f"{len(run)} readings violate the allowed {channel} range ({lower} to {upper if upper is not None else 'unbounded'}); do not clip to a boundary.")
 
-    # Long EXACTLY constant runs: focus on temperature, pressure and humidity;
-    # leave rain=0, wind=0 and nighttime solar=0 unflagged by design.
+    
     for channel in ("temp_c", "pressure_hpa", "rh_pct"):
         s = sorted_df[channel]
         consecutive = sorted_df["timestamp_utc"].diff().eq(pd.Timedelta(minutes=interval))
@@ -220,7 +217,7 @@ def main():
                 boundaries.append((times.min(), times.max()))
     if not boundaries:
         parser.error("No usable station CSV files found")
-    # Network-wide interval gives expected coverage even for a station missing data at either end.
+    
     start = min(t[0] for t in boundaries)
     end = max(t[1] for t in boundaries)
     flags = []

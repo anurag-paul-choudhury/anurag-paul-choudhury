@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime
 import pandas as pd
 
-GPS_DIR = Path(__file__).resolve().parent.parent / "gps"
+GPS_DIR = Path(__file__).resolve().parents[2] / "gps"
 
 def read_gps(station):
     records = []

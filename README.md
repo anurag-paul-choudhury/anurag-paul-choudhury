@@ -2,7 +2,7 @@
 
 **Name:** Anurag Paul Choudhury  
 **Email:** anuragpaul10t@gmail.com 
-**Video:** [Recording link]  
+**Video:** https://drive.google.com/file/d/15D6e7AOfS1nCv15WrrnMblSM6wKwQhTH/view?usp=sharing  
 **Run:** `python checker.py <data_pack_folder>`
 
 ## Project Overview
